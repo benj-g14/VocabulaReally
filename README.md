@@ -1,4 +1,4 @@
-# VocabulaRealy
+# VocabulaReally
 Learn vocabulary that you will actually use!
 
 ---
