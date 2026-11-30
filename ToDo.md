@@ -2,6 +2,7 @@
 
 ## Gedanken
 - Keine Web-App — direkt mit Android-App-Development starten, um App-Entwicklung zu üben (30.11.2026)
+- Die App soll sprachunabhängig sein — das Grundkonzept der Vokabeln, die man wirklich braucht, soll auf alle Sprachen übertragbar sein (30.11.2026)
 - Später eine Community aufbauen, wie bei KnowUnity oder Quizlet (30.11.2026)
 - Die App braucht ein Maskottchen, wie bei Duolingo (30.11.2026)
 - Es soll ein Allrounder werden — nicht zu kompliziert aufgebaut, aber auf viele Bedürfnisse angepasst (30.11.2026)
@@ -13,10 +14,9 @@
 - Lernmethode: Mix aus Spaced Repetition (Lernkern) + Gamification (Punkte, Streaks)
 - Plattform: Android (erstmal nur Android, keine Web-App)
 - Sprache: Kotlin
-- Zielsprache: noch offen
+- Sprachunabhängig: Datenmodell wird für beliebige Sprachenpaare gebaut
 
 ## Noch zu klären
-- Zielsprache festlegen — oder App von Anfang an sprachunabhängig bauen (Datenmodell für beliebige Sprachenpaare)?
 - UI-Framework: Jetpack Compose (moderne, empfohlene Android-UI-Bibliothek) — noch nicht endgültig bestätigt
 - KI/Algorithmus-Anbindung: wie genau der Algorithmus Vokabeln aus aktuellen Themen erzeugt und wie die Kosten/Technik aussehen (erst später, für Prototyp nicht nötig)
 - Prototyp-Umfang festlegen
