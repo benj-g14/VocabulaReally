@@ -1,9 +1,12 @@
 # ToDo
 
+## Gedanken
+- Erst einen Web-App-Prototyp bauen, später als wirkliche App herausbringen (30.11.2026)
+
 ## Entschieden
 - Vokabelquellen: Mix (kuratierte Basislisten + KI-Vorschläge aus aktuellen Themen + eigene Einträge)
 - Lernmethode: Mix aus Spaced Repetition (Lernkern) + Gamification (Punkte, Streaks)
-- Plattform: offen — erst Prototyp
+- Plattform: Web-App-Prototyp zuerst, später echte App (iOS/Android)
 - Zielsprache: noch offen
 
 ## Noch zu klären
@@ -21,6 +24,7 @@
 - Fortschritt lokal im Browser (localStorage)
 
 ## Später / Ideen
+- Echte App (iOS/Android) aus dem Prototypen machen
 - KI generiert Vokabeln aus aktuellen Themen (Nachrichten, Wetter, lokale Events, Kalender)
 - Backend + Benutzerkonten statt localStorage
 - Audio/Aussprache (Text-to-Speech)
