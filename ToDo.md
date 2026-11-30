@@ -1,7 +1,27 @@
-1. Think of the important stuff
+# ToDo
 
-2. Choose Language the app will be written in
+## Entschieden
+- Vokabelquellen: Mix (kuratierte Basislisten + KI-Vorschläge aus aktuellen Themen + eigene Einträge)
+- Lernmethode: Mix aus Spaced Repetition (Lernkern) + Gamification (Punkte, Streaks)
+- Plattform: offen — erst Prototyp
+- Zielsprache: noch offen
 
-3. something differnt
+## Noch zu klären
+- Zielsprache festlegen — oder App von Anfang an sprachunabhängig bauen (Datenmodell für beliebige Sprachenpaare)?
+- Technik-Stack wählen (Programmiersprache/Framework) — Vorschlag: Web-App in JavaScript/TypeScript
+- KI-Anbindung: Anbieter + API-Key (erst später, für Prototyp nicht nötig)
+- Prototyp-Umfang festlegen
 
-4. find the right way
+## Prototyp (Vorschlag — noch nicht bauen)
+- ~50–100 kuratierte Alltags-Vokabeln (Supermarkt, Arzt, Alltag …)
+- Karteikarten + Multiple-Choice-Quiz
+- Einfaches SRS (Wörter kommen in Abständen wieder)
+- Punkte/Streak für Motivation
+- Eigene Wörter hinzufügen
+- Fortschritt lokal im Browser (localStorage)
+
+## Später / Ideen
+- KI generiert Vokabeln aus aktuellen Themen (Nachrichten, Wetter, lokale Events, Kalender)
+- Backend + Benutzerkonten statt localStorage
+- Audio/Aussprache (Text-to-Speech)
+- Import aus Anki / CSV
