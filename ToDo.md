@@ -14,10 +14,10 @@
 - Lernmethode: Mix aus Spaced Repetition (Lernkern) + Gamification (Punkte, Streaks)
 - Plattform: Android (erstmal nur Android, keine Web-App)
 - Sprache: Kotlin
+- UI-Framework: Jetpack Compose
 - Sprachunabhängig: Datenmodell wird für beliebige Sprachenpaare gebaut
 
 ## Noch zu klären
-- UI-Framework: Jetpack Compose (moderne, empfohlene Android-UI-Bibliothek) — noch nicht endgültig bestätigt
 - KI/Algorithmus-Anbindung: wie genau der Algorithmus Vokabeln aus aktuellen Themen erzeugt und wie die Kosten/Technik aussehen (erst später, für Prototyp nicht nötig)
 - Prototyp-Umfang festlegen
 
