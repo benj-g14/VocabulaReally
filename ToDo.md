@@ -1,14 +1,14 @@
 # ToDo
 
 ## Gedanken
-- Keine Web-App — direkt mit Android-App-Development starten, um App-Entwicklung zu üben (30.11.2026)
-- Die App soll sprachunabhängig sein — das Grundkonzept der Vokabeln, die man wirklich braucht, soll auf alle Sprachen übertragbar sein (30.11.2026)
-- Später eine Community aufbauen, wie bei KnowUnity oder Quizlet (30.11.2026)
-- Die App braucht ein Maskottchen, wie bei Duolingo (30.11.2026)
-- Es soll ein Allrounder werden — nicht zu kompliziert aufgebaut, aber auf viele Bedürfnisse angepasst (30.11.2026)
-- Tagliche Aufgaben (dailies), wie bei Chess.com (30.11.2026)
-- Kein echter KI-Chatbot, sondern ein Algorithmus, der aktuelle Themen benutzt, um Vokabeln zu erstellen, die auf den Benutzer angepasst sind (30.11.2026)
-- Best-Practices von Tech-Influencern — anwendbar auf die App (30.11.2026):
+- Keine Web-App — direkt mit Android-App-Development starten, um App-Entwicklung zu üben
+- Die App soll sprachunabhängig sein — das Grundkonzept der Vokabeln, die man wirklich braucht, soll auf alle Sprachen übertragbar sein
+- Später eine Community aufbauen, wie bei KnowUnity oder Quizlet
+- Die App braucht ein Maskottchen, wie bei Duolingo
+- Es soll ein Allrounder werden — nicht zu kompliziert aufgebaut, aber auf viele Bedürfnisse angepasst
+- Tagliche Aufgaben (dailies), wie bei Chess.com
+- Kein echter KI-Chatbot, sondern ein Algorithmus, der aktuelle Themen benutzt, um Vokabeln zu erstellen, die auf den Benutzer angepasst sind
+- Best-Practices von Tech-Influencern — anwendbar auf die App:
   - Mikrointeraktionen: Swipe Actions (Karteikarten: rechts = richtig, links = falsch), Particle Feedback (Feier-Moment nach Lerneinheit), Progress Indicators, Empty States (keine eigenen Vokabeln), Input Feedback, Skeleton Loading, Theme Switching, Hold to Confirm (beim Löschen)
   - Zeigarnik-Effekt: App öffnet direkt beim ungeschafften Lernstatus, konkretes Benennen des Ungeschafften, pro Session eine Sache abschließen, offene Schleife als Cliffhanger
   - Formulare: Buttons während des Sendens deaktivieren, Validierung erst nach Verlassen des Feldes, klare Button-Beschriftungen, nur notwendige Daten
@@ -17,11 +17,11 @@
   - Performance: LazyColumn für Vokabel-Listen, Bilder komprimieren, Caching (später Room), bewusste Bibliotheksauswahl
   - Page Transitions: im Prototyp einfach und tastenfreundlich, später üppigere Choreografie
   - Typografie: Aloe-Font als Open-Source-Vorschlag prüfen
-- Zwei Lernmodi, die Nutzer wählen können (30.11.2026):
+- Zwei Lernmodi, die Nutzer wählen können:
   - Modus „unterwegs ohne Tippen" — schnelle Antworten ohne Tastatur (z.B. Multiple-Choice / Swipe)
   - Modus „zu Hause mit Tippen" — ausführlicheres Lernen mit Tippaktivitäten
   - Grund: Verteilung der Arbeit und Beibehaltung des Abrufcharakters
-- Lerninhalte sollen mehr als nur das Wort bieten: Bilder, Beispielsätze und Kontext (30.11.2026)
+- Lerninhalte sollen mehr als nur das Wort bieten: Bilder, Beispielsätze und Kontext
 
 ## Entschieden
 - Vokabelquellen: Mix (kuratierte Basislisten + KI-Vorschläge aus aktuellen Themen + eigene Einträge)
