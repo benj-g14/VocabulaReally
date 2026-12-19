@@ -17,6 +17,11 @@
   - Performance: LazyColumn für Vokabel-Listen, Bilder komprimieren, Caching (später Room), bewusste Bibliotheksauswahl
   - Page Transitions: im Prototyp einfach und tastenfreundlich, später üppigere Choreografie
   - Typografie: Aloe-Font als Open-Source-Vorschlag prüfen
+- Zwei Lernmodi, die Nutzer wählen können (30.11.2026):
+  - Modus „unterwegs ohne Tippen" — schnelle Antworten ohne Tastatur (z.B. Multiple-Choice / Swipe)
+  - Modus „zu Hause mit Tippen" — ausführlicheres Lernen mit Tippaktivitäten
+  - Grund: Verteilung der Arbeit und Beibehaltung des Abrufcharakters
+- Lerninhalte sollen mehr als nur das Wort bieten: Bilder, Beispielsätze und Kontext (30.11.2026)
 
 ## Entschieden
 - Vokabelquellen: Mix (kuratierte Basislisten + KI-Vorschläge aus aktuellen Themen + eigene Einträge)
@@ -25,6 +30,7 @@
 - Sprache: Kotlin
 - UI-Framework: Jetpack Compose
 - Sprachunabhängig: Datenmodell wird für beliebige Sprachenpaare gebaut
+- App-Größe: max. 10 MB Download-Größe als Limit (Barrierefreiheit/Zugang)
 
 ## Noch zu klären
 - KI/Algorithmus-Anbindung: wie genau der Algorithmus Vokabeln aus aktuellen Themen erzeugt und wie die Kosten/Technik aussehen (erst später, für Prototyp nicht nötig)
