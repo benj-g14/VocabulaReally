@@ -8,6 +8,15 @@
 - Es soll ein Allrounder werden — nicht zu kompliziert aufgebaut, aber auf viele Bedürfnisse angepasst (30.11.2026)
 - Tagliche Aufgaben (dailies), wie bei Chess.com (30.11.2026)
 - Kein echter KI-Chatbot, sondern ein Algorithmus, der aktuelle Themen benutzt, um Vokabeln zu erstellen, die auf den Benutzer angepasst sind (30.11.2026)
+- Best-Practices von Tech-Influencern — anwendbar auf die App (30.11.2026):
+  - Mikrointeraktionen: Swipe Actions (Karteikarten: rechts = richtig, links = falsch), Particle Feedback (Feier-Moment nach Lerneinheit), Progress Indicators, Empty States (keine eigenen Vokabeln), Input Feedback, Skeleton Loading, Theme Switching, Hold to Confirm (beim Löschen)
+  - Zeigarnik-Effekt: App öffnet direkt beim ungeschafften Lernstatus, konkretes Benennen des Ungeschafften, pro Session eine Sache abschließen, offene Schleife als Cliffhanger
+  - Formulare: Buttons während des Sendens deaktivieren, Validierung erst nach Verlassen des Feldes, klare Button-Beschriftungen, nur notwendige Daten
+  - Layout: Touch Targets groß genug, Dark Mode flackerfrei (Theme vor Render), Aspect Ratio für Bilder, Fehlerzustand mit Retry-Button
+  - Barrierefreiheit: Content Descriptions, Farbkontrast, Tastatur/Fokus
+  - Performance: LazyColumn für Vokabel-Listen, Bilder komprimieren, Caching (später Room), bewusste Bibliotheksauswahl
+  - Page Transitions: im Prototyp einfach und tastenfreundlich, später üppigere Choreografie
+  - Typografie: Aloe-Font als Open-Source-Vorschlag prüfen
 
 ## Entschieden
 - Vokabelquellen: Mix (kuratierte Basislisten + KI-Vorschläge aus aktuellen Themen + eigene Einträge)
